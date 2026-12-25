@@ -1,12 +1,12 @@
-# Desafio PDV com Descontos — Python
+## Desafio PDV com Descontos — Python
 
 Simulador de ponto de venda em linha de comando, desenvolvido para a trilha de Desenvolvimento Back-end.
 
-## O que resolve
+### O que resolve
 
 Recebe compras sucessivas, aplica regras de desconto conforme a idade e o valor da compra, valida entradas e apresenta um resumo financeiro final.
 
-## Regras implementadas
+### Regras implementadas
 
 1. Se a idade for **65 anos ou mais**, aplicar **20%** de desconto.
 2. Se o valor **após o primeiro desconto** for **maior que R$ 100,00**, aplicar mais **10%**.
@@ -15,11 +15,11 @@ Recebe compras sucessivas, aplica regras de desconto conforme a idade e o valor 
 
 **Exemplo:** compra de R$ 200,00 para cliente de 65 anos → R$ 160,00 após o desconto por idade → **R$ 144,00** ao final.
 
-## Validações
+### Validações
 
 O script rejeita valores de compra negativos ou não numéricos e idades negativas ou não inteiras. Uma entrada inválida leva ao início de uma nova tentativa de compra.
 
-## Como executar
+### Como executar
 
 Requisito: Python 3 instalado. Não há dependências externas indicadas no script.
 
@@ -31,7 +31,7 @@ python pdv.py
 
 No Windows, se necessário, substitua `python` por `py`.
 
-## Organização
+### Organização
 
 ```text
 Desafio-PDV-Python/
@@ -43,14 +43,16 @@ Desafio-PDV-Python/
 └── README.md
 ```
 
-## Testes e evidências
+### Testes e evidências
 
-O [README detalhado do nível 1](nivel_1/README.md) apresenta dez cenários com valores esperados, inclusive casos-limite. Há imagens de execução no repositório. Esses cenários estão documentados; não há uma suíte automatizada de testes no código analisado.
+O [README detalhado do nível 1](nivel_1/README.md) apresenta dez cenários com valores esperados, inclusive casos-limite. As capturas abaixo mostram a execução real dos cenários oficiais.
 
 ![Captura de teste do PDV](teste_oficial_01.png)
 
-## Possíveis melhorias
+### Próximos passos
 
 Isolar o cálculo dos descontos em funções testáveis, adicionar testes automatizados e melhorar a formatação de valores monetários.
 
-**Desenvolvedora:** Isabel Conceição Sousa.
+### Autora
+
+Isabel Conceição Sousa · [LinkedIn](https://www.linkedin.com/in/isabel-sousa-49b588197) · [GitHub](https://github.com/Isabel828)
